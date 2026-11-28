@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Paginated collection",
+  "type": "object",
+  "required": ["total", "data"],
+  "properties": {
+    "total": { "type": "integer" },
+    "limit": { "type": "integer" },
+    "skip": { "type": "integer" },
+    "data": { "type": "array" }
+  },
+  "additionalProperties": true
+}

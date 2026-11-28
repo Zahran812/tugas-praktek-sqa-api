@@ -1,0 +1,32 @@
+target/
+build/
+out/
+
+# Allure reports and raw results
+allure-results/
+allure-report/
+.allure/
+*.allure
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.local
+
+# Logs
+*.log
+logs/

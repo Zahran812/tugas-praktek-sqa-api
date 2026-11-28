@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  Mutation suite: changes data in the shared staging environment.
+  Every scenario either creates its own AUTO_SIT_ record or resolves a live record id and
+  reports a zero-impact result; this suite is intentionally NOT part of the default run.
+-->
+<suite name="HADIR SIT API - Mutation" parallel="none" verbose="1">
+
+    <listeners>
+        <listener class-name="com.dikahadir.api.listeners.SuiteListener"/>
+    </listeners>
+
+    <test name="Approval and management mutations">
+        <groups>
+            <run>
+                <include name="mutation"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.dikahadir.api.tests.admin.AdminApprovalTest"/>
+            <class name="com.dikahadir.api.tests.admin.AdminManagementTest"/>
+            <class name="com.dikahadir.api.tests.admin.AdminReportTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeAttendanceTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeePermitTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeCorrectionTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeSickTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeLeaveTest"/>
+            <class name="com.dikahadir.api.tests.security.AuthorizationMatrixTest"/>
+        </classes>
+    </test>
+</suite>

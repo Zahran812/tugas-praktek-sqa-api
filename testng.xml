@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="HADIR SIT API - Full Regression" parallel="none" verbose="1">
+
+    <listeners>
+        <listener class-name="com.dikahadir.api.listeners.SuiteListener"/>
+    </listeners>
+
+    <test name="Admin API (read-only + authentication)">
+        <groups>
+            <run>
+                <exclude name="mutation"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.dikahadir.api.tests.admin.AdminAuthTest"/>
+            <class name="com.dikahadir.api.tests.admin.AdminDashboardPendingTest"/>
+            <class name="com.dikahadir.api.tests.admin.AdminReportTest"/>
+            <class name="com.dikahadir.api.tests.admin.AdminManagementTest"/>
+        </classes>
+    </test>
+
+    <test name="Employee API (read-only + authentication)">
+        <groups>
+            <run>
+                <exclude name="mutation"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.dikahadir.api.tests.employee.EmployeeAuthTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeAttendanceTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeHistoryTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeePermitTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeCorrectionTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeSickTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeLeaveTest"/>
+            <class name="com.dikahadir.api.tests.employee.EmployeeOvertimeTest"/>
+        </classes>
+    </test>
+
+    <test name="Input validation (data driven)">
+        <classes>
+            <class name="com.dikahadir.api.tests.data.LoginValidationDataDrivenTest"/>
+        </classes>
+    </test>
+
+    <test name="Security &amp; authorization">
+        <groups>
+            <run>
+                <exclude name="mutation"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.dikahadir.api.tests.security.AuthorizationMatrixTest"/>
+        </classes>
+    </test>
+</suite>

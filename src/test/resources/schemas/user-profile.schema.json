@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Authenticated user profile",
+  "type": "object",
+  "required": ["id", "fullname", "email"],
+  "properties": {
+    "id": { "type": "string" },
+    "fullname": { "type": "string" },
+    "email": { "type": "string" },
+    "photo": { "type": ["string", "null"] },
+    "role": { "type": ["string", "null"] },
+    "companyId": { "type": ["string", "null"] },
+    "jobLevel": { "type": ["object", "null"] },
+    "employee_type": { "type": ["string", "null"] }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "API-VAL-LOGIN-001",
+    "description": "Tanpa field strategy",
+    "email": "admin@hadir.com",
+    "encPass": "<RSA_WRONG_PASSWORD>",
+    "strategy": null,
+    "rawBody": null
+  },
+  {
+    "id": "API-VAL-LOGIN-002",
+    "description": "Email string kosong",
+    "email": "",
+    "encPass": "<RSA_WRONG_PASSWORD>",
+    "strategy": "local",
+    "rawBody": null
+  },
+  {
+    "id": "API-VAL-LOGIN-003",
+    "description": "Format email tidak valid",
+    "email": "not-an-email",
+    "encPass": "<RSA_WRONG_PASSWORD>",
+    "strategy": "local",
+    "rawBody": null
+  },
+  {
+    "id": "API-VAL-LOGIN-004",
+    "description": "encPass string kosong",
+    "email": "admin@hadir.com",
+    "encPass": "",
+    "strategy": "local",
+    "rawBody": null
+  },
+  {
+    "id": "API-VAL-LOGIN-005",
+    "description": "encPass bukan Base64 valid",
+    "email": "admin@hadir.com",
+    "encPass": "%%%not-a-ciphertext%%%",
+    "strategy": "local",
+    "rawBody": null
+  },
+  {
+    "id": "API-VAL-LOGIN-006",
+    "description": "Strategy tidak dikenal",
+    "email": "admin@hadir.com",
+    "encPass": "<RSA_WRONG_PASSWORD>",
+    "strategy": "ldap",
+    "rawBody": null
+  },
+  {
+    "id": "API-VAL-LOGIN-007",
+    "description": "Body bukan JSON",
+    "rawBody": "this-is-not-json"
+  }
+]
